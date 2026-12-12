@@ -6,4 +6,5 @@ I am developing my skills in networking and DevOps tools, documenting my progres
 
 **Current Skills**:
 - Python
+- Git and GitHub
 - Linux
